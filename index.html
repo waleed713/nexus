@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NEXUS Digital Agency — We craft premium digital experiences that push boundaries." />
+  <title>NEXUS — Premium Digital Agency</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Urbanist:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       CURSOR
+  ============================================================ -->
+  <div class="custom-cursor" id="cursor"></div>
+  <div class="custom-cursor-follower" id="cursor-follower"></div>
+
+  <!-- ============================================================
+       LOADER
+  ============================================================ -->
+  <div class="page-loader" id="page-loader">
+    <div class="loader-inner">
+      <span class="loader-logo">NEXUS</span>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       NAVBAR
+  ============================================================ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <!-- Logo -->
+      <a href="#" class="nav-logo">
+        <img src="images/NEXUS AGENCY (1).png" alt="NEXUS Digital Agency" class="nav-logo-img" />
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="nav-links" id="nav-links">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#tech" class="nav-link">Tech</a>
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#process" class="nav-link">Process</a>
+        <a href="#contact" class="nav-link nav-cta-link">Let's Talk</a>
+      </nav>
+
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       1. HERO SECTION
+  ============================================================ -->
+  <section class="hero" id="hero">
+    <!-- Animated background blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- Noise overlay -->
+    <div class="noise-overlay"></div>
+
+    <div class="container hero-container">
+      <!-- Left Content -->
+      <div class="hero-content">
+        <div class="hero-badge reveal-up">
+          <span class="badge-dot"></span>
+          Available for projects · 2025
+        </div>
+
+        <h1 class="hero-heading reveal-up delay-1">
+          We Build<br />
+          <span class="gradient-text">Digital</span><br />
+          Legends.
+        </h1>
+
+        <p class="hero-sub reveal-up delay-2">
+          Premium design, flawless code, and bold strategy — everything your brand needs to dominate the digital landscape.
+        </p>
+
+        <div class="hero-actions reveal-up delay-3">
+          <a href="#contact" class="btn btn-primary">
+            <span>Start a Project</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#work" class="btn btn-ghost">View Our Work</a>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="scroll-hint reveal-up delay-4">
+          <div class="scroll-line"></div>
+          <span>Scroll Down</span>
+        </div>
+      </div>
+
+      <!-- Right: Floating Cards -->
+      <div class="hero-cards">
+        <div class="float-card card-creative reveal-right delay-1">
+          <div class="fc-icon">✦</div>
+          <div class="fc-label">Creative</div>
+          <div class="fc-sub">We think beyond</div>
+        </div>
+        <div class="float-card card-innovative reveal-right delay-2">
+          <div class="fc-icon">◈</div>
+          <div class="fc-label">Innovative</div>
+          <div class="fc-sub">Tech-forward design</div>
+        </div>
+        <div class="float-card card-effective reveal-right delay-3">
+          <div class="fc-icon">▲</div>
+          <div class="fc-label">Effective</div>
+          <div class="fc-sub">Results that matter</div>
+        </div>
+
+        <!-- Hero visual ring -->
+        <div class="hero-ring">
+          <div class="ring-inner">
+             <span class="ring-label">NEXUS</span>
+            </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       2. METRICS SECTION
+  ============================================================ -->
+  <section class="metrics" id="metrics">
+    <div class="container">
+      <div class="section-tag reveal-up">By The Numbers</div>
+      <h2 class="section-title reveal-up delay-1">Results That <span class="gradient-text">Speak</span></h2>
+
+      <!-- Stat counters -->
+      <div class="stats-grid">
+        <div class="stat-card glass reveal-up delay-1">
+          <div class="stat-number" data-target="250">0</div>
+          <div class="stat-suffix">+</div>
+          <div class="stat-label">Projects Delivered</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="--pct: 85%"></div></div>
+        </div>
+        <div class="stat-card glass reveal-up delay-2">
+          <div class="stat-number" data-target="98">0</div>
+          <div class="stat-suffix">%</div>
+          <div class="stat-label">Client Satisfaction</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="--pct: 98%"></div></div>
+        </div>
+        <div class="stat-card glass reveal-up delay-3">
+          <div class="stat-number" data-target="12">0</div>
+          <div class="stat-suffix">+</div>
+          <div class="stat-label">Years Experience</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="--pct: 70%"></div></div>
+        </div>
+        <div class="stat-card glass reveal-up delay-4">
+          <div class="stat-number" data-target="40">0</div>
+          <div class="stat-suffix">+</div>
+          <div class="stat-label">Awards Won</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="--pct: 60%"></div></div>
+        </div>
+      </div>
+
+      <!-- Bar Chart Visual -->
+      <!-- Premium Revenue Chart -->
+<div class="revenue-chart-wrapper glass reveal-up delay-2" id="revenue-chart-section">
+  <div class="rc-header">
+    <div class="rc-header-left">
+      <div class="rc-title">Revenue Growth</div>
+      <div class="rc-subtitle">2021 — 2025 · Annual Performance</div>
+    </div>
+    <div class="rc-header-right">
+      <div class="rc-total-label">Total 2025</div>
+      <div class="rc-total-value">$4.0M</div>
+      <div class="rc-badge">▲ +233% since 2021</div>
+    </div>
+  </div>
+  <div class="rc-body">
+    <div class="rc-y-axis">
+      <span>$4M</span><span>$3M</span><span>$2M</span><span>$1M</span><span>$0</span>
+    </div>
+    <div class="rc-chart-area">
+      <div class="rc-grid-lines">
+        <div class="rc-grid-line"></div><div class="rc-grid-line"></div>
+        <div class="rc-grid-line"></div><div class="rc-grid-line"></div>
+        <div class="rc-grid-line"></div>
+      </div>
+      <svg class="rc-svg" viewBox="0 0 1000 300" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#ff4d4d" stop-opacity="0.35"/>
+            <stop offset="60%" stop-color="#7a5cff" stop-opacity="0.1"/>
+            <stop offset="100%" stop-color="#ff4d4d" stop-opacity="0"/>
+          </linearGradient>
+          <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#ff4d4d"/>
+            <stop offset="50%" stop-color="#ff8c42"/>
+            <stop offset="100%" stop-color="#7a5cff"/>
+          </linearGradient>
+          <filter id="glowFilter">
+            <feGaussianBlur stdDeviation="3" result="blur"/>
+            <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+        </defs>
+        <path class="rc-area-path" d="M 100,255 L 300,195 L 500,150 L 700,84 L 900,30 L 900,300 L 100,300 Z" fill="url(#areaGrad)"/>
+        <path class="rc-line-path" d="M 100,255 L 300,195 L 500,150 L 700,84 L 900,30" fill="none" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round"/>
+        <path class="rc-area-path" d="M 100,255 L 300,195 L 500,150 L 700,84 L 900,30" fill="none" stroke="url(#lineGrad)" stroke-width="8" stroke-linecap="round" opacity="0.15"/>
+        <circle class="rc-dot rc-area-path" cx="100" cy="255" r="6" fill="#ff4d4d" filter="url(#glowFilter)"/>
+        <circle class="rc-dot rc-area-path" cx="300" cy="195" r="6" fill="#ff6a30" filter="url(#glowFilter)"/>
+        <circle class="rc-dot rc-area-path" cx="500" cy="150" r="6" fill="#ff8c42" filter="url(#glowFilter)"/>
+        <circle class="rc-dot rc-area-path" cx="700" cy="84"  r="6" fill="#a070ff" filter="url(#glowFilter)"/>
+        <circle class="rc-dot rc-area-path" cx="900" cy="30"  r="8" fill="#7a5cff" filter="url(#glowFilter)"/>
+        <circle class="rc-area-path rc-pulse-ring" cx="900" cy="30" r="14" fill="none" stroke="#7a5cff" stroke-width="2" opacity="0.4"/>
+      </svg>
+      <div class="rc-columns">
+        <div class="rc-col" data-year="2021">
+          <div class="rc-col-bar" style="--col-h: 45%"></div>
+          <div class="rc-col-tooltip"><div class="rc-tt-year">2021</div><div class="rc-tt-val">$1.2M</div><div class="rc-tt-growth">Base year</div></div>
+        </div>
+        <div class="rc-col" data-year="2022">
+          <div class="rc-col-bar" style="--col-h: 62%"></div>
+          <div class="rc-col-tooltip"><div class="rc-tt-year">2022</div><div class="rc-tt-val">$1.8M</div><div class="rc-tt-growth">▲ +50%</div></div>
+        </div>
+        <div class="rc-col" data-year="2023">
+          <div class="rc-col-bar" style="--col-h: 75%"></div>
+          <div class="rc-col-tooltip"><div class="rc-tt-year">2023</div><div class="rc-tt-val">$2.4M</div><div class="rc-tt-growth">▲ +33%</div></div>
+        </div>
+        <div class="rc-col" data-year="2024">
+          <div class="rc-col-bar" style="--col-h: 88%"></div>
+          <div class="rc-col-tooltip"><div class="rc-tt-year">2024</div><div class="rc-tt-val">$3.1M</div><div class="rc-tt-growth">▲ +29%</div></div>
+        </div>
+        <div class="rc-col active" data-year="2025">
+          <div class="rc-col-bar" style="--col-h: 100%"></div>
+          <div class="rc-col-tooltip"><div class="rc-tt-year">2025</div><div class="rc-tt-val">$4.0M</div><div class="rc-tt-growth">▲ +29%</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="rc-x-axis">
+    <span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span>
+  </div>
+  <div class="rc-legend">
+    <div class="rc-legend-item"><span class="rc-legend-dot" style="background:#ff4d4d"></span> Revenue ($M)</div>
+    <div class="rc-legend-item"><span class="rc-legend-dot" style="background:#7a5cff"></span> Projected / Achieved</div>
+  </div>
+</div>
+  </section>
+
+  <!-- ============================================================
+       3. SERVICES SECTION
+  ============================================================ -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-tag reveal-up">What We Do</div>
+      <h2 class="section-title reveal-up delay-1">Our <span class="gradient-text">Core</span> Services</h2>
+
+      <div class="services-grid">
+        <!-- Card 1 -->
+        <div class="service-card glass reveal-up delay-1">
+          <div class="sc-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="4" width="18" height="18" rx="3" stroke="currentColor" stroke-width="2.5"/>
+              <rect x="26" y="4" width="18" height="18" rx="3" stroke="currentColor" stroke-width="2.5"/>
+              <rect x="4" y="26" width="18" height="18" rx="3" stroke="currentColor" stroke-width="2.5"/>
+              <rect x="26" y="26" width="18" height="18" rx="3" stroke="currentColor" stroke-width="2.5"/>
+            </svg>
+          </div>
+          <h3 class="sc-title">UI/UX Design</h3>
+          <p class="sc-desc">We craft interfaces that captivate, convert, and create lasting impressions. Every pixel has a purpose.</p>
+          <div class="sc-tags">
+            <span>Figma</span><span>Prototyping</span><span>Research</span>
+          </div>
+          <a href="#contact" class="sc-link">
+            Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="service-card glass reveal-up delay-2">
+          <div class="sc-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <polyline points="8,16 2,24 8,32" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <polyline points="40,16 46,24 40,32" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <line x1="30" y1="6" x2="18" y2="42" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="sc-title">Web Development</h3>
+          <p class="sc-desc">Blazing-fast, SEO-optimized, scalable web applications built with cutting-edge technologies.</p>
+          <div class="sc-tags">
+            <span>React</span><span>Next.js</span><span>Node</span>
+          </div>
+          <a href="#contact" class="sc-link">
+            Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="service-card glass reveal-up delay-3">
+          <div class="sc-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M12 24 Q18 14 24 24 Q30 34 36 24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+              <circle cx="24" cy="24" r="4" fill="currentColor"/>
+            </svg>
+          </div>
+          <h3 class="sc-title">Brand Strategy</h3>
+          <p class="sc-desc">From identity systems to voice and positioning — we build brands that own their category.</p>
+          <div class="sc-tags">
+            <span>Identity</span><span>Naming</span><span>Strategy</span>
+          </div>
+          <a href="#contact" class="sc-link">
+            Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="service-card glass reveal-up delay-4">
+          <div class="sc-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="10" width="36" height="28" rx="4" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M6 18h36" stroke="currentColor" stroke-width="2.5"/>
+              <circle cx="12" cy="14" r="2" fill="currentColor"/>
+              <circle cx="19" cy="14" r="2" fill="currentColor"/>
+              <path d="M16 28l6-6 4 4 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="sc-title">Digital Marketing</h3>
+          <p class="sc-desc">Data-driven campaigns that grow audiences, generate leads, and deliver measurable ROI.</p>
+          <div class="sc-tags">
+            <span>SEO</span><span>Paid Ads</span><span>Analytics</span>
+          </div>
+          <a href="#contact" class="sc-link">
+            Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       4. TECH STACK SECTION
+  ============================================================ -->
+  <section class="tech" id="tech">
+    <div class="container tech-container">
+      <!-- Left: Text -->
+      <div class="tech-content reveal-left">
+        <div class="section-tag">Our Arsenal</div>
+        <h2 class="section-title">Powered by <span class="gradient-text">World-Class</span> Tech</h2>
+        <p class="tech-desc">We leverage the most powerful, modern, and battle-tested technologies to build experiences that are fast, scalable, and future-proof.</p>
+
+        <!-- Tech badges -->
+        <div class="tech-badges">
+          <div class="tech-badge">
+            <span class="tb-dot"></span> React & Next.js
+          </div>
+          <div class="tech-badge">
+            <span class="tb-dot tb-orange"></span> Node.js & Express
+          </div>
+          <div class="tech-badge">
+            <span class="tb-dot tb-purple"></span> Three.js & GSAP
+          </div>
+          <div class="tech-badge">
+            <span class="tb-dot"></span> TypeScript & GraphQL
+          </div>
+          <div class="tech-badge">
+            <span class="tb-dot tb-orange"></span> AWS & Docker
+          </div>
+          <div class="tech-badge">
+            <span class="tb-dot tb-purple"></span> Figma & Framer
+          </div>
+        </div>
+
+        <a href="#contact" class="btn btn-primary">Build With Us</a>
+      </div>
+
+      <!-- Right: Illustration -->
+      <div class="tech-visual reveal-right">
+        <div class="tech-illustration">
+          <!-- SVG Tech Visual - Inline SVG used as decoration, not content -->
+          <div class="tech-orb">
+            <div class="orb-ring orb-ring-1"></div>
+            <div class="orb-ring orb-ring-2"></div>
+            <div class="orb-ring orb-ring-3"></div>
+            <div class="orb-core">
+              <span>&#60;/&#62;</span>
+            </div>
+            <!-- Orbiting icons -->
+            <div class="orbit-icon oi-1">⚛</div>
+            <div class="orbit-icon oi-2">🐳</div>
+            <div class="orbit-icon oi-3">⚡</div>
+            <div class="orbit-icon oi-4">🔷</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       5. TESTIMONIALS
+  ============================================================ -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-tag reveal-up">Client Love</div>
+      <h2 class="section-title reveal-up delay-1">What Clients <span class="gradient-text">Say</span></h2>
+
+      <div class="testimonial-slider-wrapper reveal-up delay-2">
+        <div class="testimonial-track" id="testimonial-track">
+          <!-- Slide 1 -->
+          <div class="testimonial-slide">
+            <div class="testi-card glass">
+              <div class="testi-quote">"</div>
+              <p class="testi-text">NEXUS completely transformed our digital presence. Our conversion rate tripled in just 3 months. The team's attention to detail and creative vision is unmatched.</p>
+              <div class="testi-author">
+                <div class="testi-avatar">AK</div>
+                <div class="testi-info">
+                  <div class="testi-name">Ahmad Khan</div>
+                  <div class="testi-role">CEO, TechVentures PK</div>
+                </div>
+                <div class="testi-stars">★★★★★</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="testimonial-slide">
+            <div class="testi-card glass">
+              <div class="testi-quote">"</div>
+              <p class="testi-text">Working with NEXUS felt like having a world-class team embedded in our company. They delivered ahead of schedule and exceeded every expectation we had.</p>
+              <div class="testi-author">
+                <div class="testi-avatar">SR</div>
+                <div class="testi-info">
+                  <div class="testi-name">Sara Rehman</div>
+                  <div class="testi-role">Founder, Bloom Studio</div>
+                </div>
+                <div class="testi-stars">★★★★★</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="testimonial-slide">
+            <div class="testi-card glass">
+              <div class="testi-quote">"</div>
+              <p class="testi-text">The brand identity NEXUS built for us was breathtaking. We went from a startup to a recognized brand in under 6 months. Absolutely phenomenal work.</p>
+              <div class="testi-author">
+                <div class="testi-avatar">MZ</div>
+                <div class="testi-info">
+                  <div class="testi-name">Marcus Ziegler</div>
+                  <div class="testi-role">CMO, NovaBrand Berlin</div>
+                </div>
+                <div class="testi-stars">★★★★★</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 4 -->
+          <div class="testimonial-slide">
+            <div class="testi-card glass">
+              <div class="testi-quote">"</div>
+              <p class="testi-text">Pure professionals. Their development team built our SaaS platform with impeccable code quality. The site is lightning fast and our users love it.</p>
+              <div class="testi-author">
+                <div class="testi-avatar">LP</div>
+                <div class="testi-info">
+                  <div class="testi-name">Layla Patel</div>
+                  <div class="testi-role">CTO, CloudStack Inc.</div>
+                </div>
+                <div class="testi-stars">★★★★★</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="testi-controls">
+          <button class="testi-btn" id="testi-prev" aria-label="Previous testimonial">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          </button>
+          <div class="testi-dots" id="testi-dots">
+            <span class="dot active" data-index="0"></span>
+            <span class="dot" data-index="1"></span>
+            <span class="dot" data-index="2"></span>
+            <span class="dot" data-index="3"></span>
+          </div>
+          <button class="testi-btn" id="testi-next" aria-label="Next testimonial">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       6. CASE STUDIES
+  ============================================================ -->
+  <section class="case-studies" id="work">
+    <div class="container">
+      <div class="section-tag reveal-up">Our Work</div>
+      <h2 class="section-title reveal-up delay-1">Featured <span class="gradient-text">Projects</span></h2>
+
+      <div class="cases-grid">
+        <!-- Case 1 -->
+        <div class="case-card reveal-up delay-1">
+          <div class="case-image-wrap">
+            <img src="images/ecommerce ui design.jfif" alt="LuxeShop Premium Retail Experience" class="case-image" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+            <div class="case-image case-img-1 case-img-fallback" style="display:none;"></div>
+            <div class="case-overlay">
+              <a href="#contact" class="btn btn-primary">View Project</a>
+            </div>
+          </div>
+          <div class="case-info">
+            <div class="case-tag">E-Commerce / UI Design</div>
+            <h3 class="case-title">LuxeShop — Premium Retail Experience</h3>
+            <p class="case-desc">A complete brand overhaul and e-commerce platform for a luxury fashion house. 340% revenue increase in Q1.</p>
+          </div>
+        </div>
+
+        <!-- Case 2 -->
+        <div class="case-card reveal-up delay-2">
+          <div class="case-image-wrap">
+            <img src="images/SAAS development.jfif" alt="DataPilot Analytics Dashboard" class="case-image" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+            <div class="case-image case-img-2 case-img-fallback" style="display:none;"></div>
+            <div class="case-overlay">
+              <a href="#contact" class="btn btn-primary">View Project</a>
+            </div>
+          </div>
+          <div class="case-info">
+            <div class="case-tag">SaaS / Development</div>
+            <h3 class="case-title">DataPilot — Analytics Dashboard</h3>
+            <p class="case-desc">End-to-end SaaS platform with real-time data visualization, built for enterprise scale from day one.</p>
+          </div>
+        </div>
+
+        <!-- Case 3 -->
+        <div class="case-card reveal-up delay-3">
+          <div class="case-image-wrap">
+            <img src="images/brand strategy.jfif" alt="Orbita Space-Tech Branding" class="case-image" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+            <div class="case-image case-img-3 case-img-fallback" style="display:none;"></div>
+            <div class="case-overlay">
+              <a href="#contact" class="btn btn-primary">View Project</a>
+            </div>
+          </div>
+          <div class="case-info">
+            <div class="case-tag">Brand / Strategy</div>
+            <h3 class="case-title">Orbita — Space-Tech Branding</h3>
+            <p class="case-desc">Bold identity system for a space-tech startup. Secured $4M seed funding post-rebrand.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       7. PROCESS / TIMELINE
+  ============================================================ -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-tag reveal-up">How We Work</div>
+      <h2 class="section-title reveal-up delay-1">Our <span class="gradient-text">Process</span></h2>
+
+      <div class="process-timeline">
+        <!-- Connecting line -->
+        <div class="timeline-line">
+          <div class="timeline-line-fill" id="timeline-fill"></div>
+        </div>
+
+        <!-- Step 1 -->
+        <div class="process-step reveal-up delay-1">
+          <div class="step-number">01</div>
+          <div class="step-content glass">
+            <div class="step-icon">🔍</div>
+            <h3 class="step-title">Project Analysis</h3>
+            <p class="step-desc">We deep-dive into your brand, audience, goals, and market to form a crystal-clear picture of what success looks like.</p>
+            <ul class="step-list">
+              <li>Discovery workshops</li>
+              <li>Competitor research</li>
+              <li>Goal definition</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="process-step reveal-up delay-2">
+          <div class="step-number">02</div>
+          <div class="step-content glass">
+            <div class="step-icon">🗺</div>
+            <h3 class="step-title">Strategic Planning</h3>
+            <p class="step-desc">We architect the solution — from tech stack selection to UX wireframes — before writing a single line of code.</p>
+            <ul class="step-list">
+              <li>UX wireframing</li>
+              <li>Tech architecture</li>
+              <li>Timeline & sprints</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="process-step reveal-up delay-3">
+          <div class="step-number">03</div>
+          <div class="step-content glass">
+            <div class="step-icon">⚡</div>
+            <h3 class="step-title">Production</h3>
+            <p class="step-desc">Our team executes with precision — designing, building, and testing in rapid iterative sprints with constant client feedback.</p>
+            <ul class="step-list">
+              <li>Design & development</li>
+              <li>QA & testing</li>
+              <li>Launch & scale</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       8. CONTACT SECTION
+  ============================================================ -->
+  <section class="contact" id="contact">
+    <!-- World map background -->
+    <div class="contact-map-bg"></div>
+    <div class="contact-overlay"></div>
+
+    <div class="container contact-container">
+      <!-- Left: Text -->
+      <div class="contact-info reveal-left">
+        <div class="section-tag">Get In Touch</div>
+        <h2 class="section-title">Let's Build <span class="gradient-text">Something</span> Epic</h2>
+        <p class="contact-desc">Have a project in mind? We'd love to hear about it. Drop us a message and we'll get back to you within 24 hours.</p>
+
+        <div class="contact-details">
+          <div class="cd-item">
+            <div class="cd-icon">📍</div>
+            <div>
+              <div class="cd-label">Location</div>
+              <div class="cd-value">Islamabad, Pakistan</div>
+            </div>
+          </div>
+          <div class="cd-item">
+            <div class="cd-icon">📞</div>
+            <div>
+              <div class="cd-label">Phone</div>
+              <a href="tel:03215459190" class="cd-value cd-link">0321-5459190</a>
+            </div>
+          </div>
+          <div class="cd-item">
+            <div class="cd-icon">✉️</div>
+            <div>
+              <div class="cd-label">Email</div>
+              <div class="cd-value">hello@nexusagency.io</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="contact-form-wrap glass reveal-right">
+        <div class="form-group">
+          <label class="form-label" for="name">Full Name</label>
+          <input type="text" id="name" class="form-input" placeholder="John Doe" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="email">Email Address</label>
+          <input type="email" id="email" class="form-input" placeholder="john@company.com" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="service">Service Needed</label>
+          <select id="service" class="form-input form-select">
+            <option value="">Select a service...</option>
+            <option value="design">UI/UX Design</option>
+            <option value="dev">Web Development</option>
+            <option value="brand">Brand Strategy</option>
+            <option value="marketing">Digital Marketing</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="message">Your Message</label>
+          <textarea id="message" class="form-input form-textarea" placeholder="Tell us about your project..."></textarea>
+        </div>
+        <button class="btn btn-primary btn-full" id="form-submit">
+          <span>Send Message</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+        </button>
+        <div class="form-success" id="form-success">
+          ✅ Message sent! We'll reach out within 24 hours.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       9. FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <!-- Top Footer -->
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">
+            <img src="images/NEXUS AGENCY (1).png" alt="NEXUS Digital Agency" class="nav-logo-img footer-logo-img" />
+          </a>
+          <p class="footer-tagline">We craft digital legends.<br />Premium agency. Bold results.</p>
+        </div>
+
+        <div class="footer-nav">
+          <div class="fn-col">
+            <div class="fn-heading">Services</div>
+            <a href="#services" class="fn-link">UI/UX Design</a>
+            <a href="#services" class="fn-link">Web Development</a>
+            <a href="#services" class="fn-link">Brand Strategy</a>
+            <a href="#services" class="fn-link">Digital Marketing</a>
+          </div>
+          <div class="fn-col">
+            <div class="fn-heading">Company</div>
+            <a href="#work" class="fn-link">Our Work</a>
+            <a href="#process" class="fn-link">Process</a>
+            <a href="#metrics" class="fn-link">About</a>
+            <a href="#contact" class="fn-link">Contact</a>
+          </div>
+          <div class="fn-col">
+            <div class="fn-heading">Follow Us</div>
+            <div class="social-icons">
+              <a href="#" class="social-icon" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+              </a>
+              <a href="#" class="social-icon" aria-label="Twitter/X">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+              <a href="#" class="social-icon" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="4"/><path d="M7 10v7M7 7v.01M11 17v-4a2 2 0 014 0v4M11 10v7"/></svg>
+              </a>
+              <a href="#" class="social-icon" aria-label="Dribbble">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M7.5 4.5c2 3 3 6 3 7.5 0 1.5-.5 3-1.5 5M16.5 4.5A14 14 0 0112 19.5M4 12c3-1 6-1.5 8-1.5s5 .5 8 1.5"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Footer -->
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2025 NEXUS Digital Agency. All rights reserved.</p>
+        <p class="footer-credit">Design by <a href="tel:03215459190" class="credit-name">Waleed Ahmad</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+  <!-- Dark/Light Mode Toggle -->
+<button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+  <span class="theme-icon theme-icon-dark">🌙</span>
+  <span class="theme-icon theme-icon-light">☀️</span>
+</button>
+</body>
+</html>
